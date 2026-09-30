@@ -1,0 +1,6 @@
+{
+  "name": "Church Notes",
+  "description": "AI Sermon Transcriber & Reflection with gold-and-black Bible aesthetic, multilingual auto-detection, and offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
